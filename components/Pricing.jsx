@@ -8,7 +8,7 @@ const units = [
   {
     type: "3 BHK Residences",
     size: "2900 sq.ft.",
-    price: "₹ 3.2 Cr*",
+    price: "₹ 3 Cr*",
     oldPrice: null,
     btnText: "Get Details",
     features: [
